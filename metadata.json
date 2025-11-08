@@ -1,0 +1,5 @@
+{
+  "name": "Gerador de Currículo com IA",
+  "description": "Uma aplicação web que utiliza IA para gerar um script Python para criar seu currículo profissional em formato .docx.",
+  "requestFramePermissions": []
+}
